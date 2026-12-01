@@ -1,34 +1,7 @@
 {
     "future": [
         {
-            "title": "Meeting 10: Project Roadmap + Starting Project",
-            "date": "Tuesday, November 17 2026",
-            "location": "During Lunch in Room 1325",
-            "content": "Discussing roadmap and starting the project.",
-            "references": [
-                
-            ]
-        },
-        {
-            "title": "Meeting 11: TBD",
-            "date": "Tuesday, November 24 2026",
-            "location": "During Lunch in Room 1325",
-            "content": "TBD",
-            "references": [
-                
-            ]
-        },
-        {
-            "title": "Meeting 12: TBD",
-            "date": "Tuesday, December 1 2026",
-            "location": "During Lunch in Room 1325",
-            "content": "TBD",
-            "references": [
-                
-            ]
-        },
-        {
-            "title": "Meeting 13: TBD",
+            "title": "Meeting 12: Chill Activity",
             "date": "Tuesday, December 8 2026",
             "location": "During Lunch in Room 1325",
             "content": "TBD",
@@ -268,6 +241,24 @@
             "content": "Plan project and assess skills of contributors.",
             "references": [
                 "https://docs.google.com/presentation/d/1obrl--b7iVYpm3HDujWp_otc5n9totc5VFG8j4UoKHM/edit?usp=sharing"
+            ]
+        },
+        {
+            "title": "Meeting 10: Project Roadmap + Starting Project",
+            "date": "Tuesday, November 17 2026",
+            "location": "During Lunch in Room 1325",
+            "content": "Discussing roadmap and starting the project.",
+            "references": [
+                "https://docs.google.com/presentation/d/1CcQEU6fxtBSfywTJgKHTSHWmEgVGX77T9AClauJymOw/edit?usp=sharing"                
+            ]
+        },
+        {
+            "title": "Meeting 11: Project Work Day",
+            "date": "Tuesday, December 1 2026",
+            "location": "During Lunch in Room 1325",
+            "content": "Learn about a KNN and implement it in our project",
+            "references": [
+                "https://docs.google.com/presentation/d/1E2TYhL0bgmUjIgEDmZKKRzU6HsG9JG85pZfqPaUmgpM/edit?usp=sharing"
             ]
         }
     ]
