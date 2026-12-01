@@ -1,12 +1,14 @@
 {
     "future": [
         {
-            "title": "Meeting 12: Chill Activity",
+            "title": "Meeting 11: Project Work Day + Chill Day",
             "date": "Tuesday, December 8 2026",
             "location": "During Lunch in Room 1325",
-            "content": "TBD",
+            "content": "Learn about a KNN and implement it in our project, then a chill activity",
             "references": [
-                
+                "https://docs.google.com/presentation/d/1E2TYhL0bgmUjIgEDmZKKRzU6HsG9JG85pZfqPaUmgpM/edit?usp=sharing",
+                "https://github.com/bhsmlc/bhsmlc-resources/blob/main/projects/music-recommendation-system/spotify-tracks.csv",
+                "https://github.com/bhsmlc/bhsmlc-resources/blob/main/projects/music-recommendation-system/music_rec_knn.ipynb"
             ]
         }
     ],
@@ -250,17 +252,6 @@
             "content": "Discussing roadmap and starting the project.",
             "references": [
                 "https://docs.google.com/presentation/d/1CcQEU6fxtBSfywTJgKHTSHWmEgVGX77T9AClauJymOw/edit?usp=sharing"                
-            ]
-        },
-        {
-            "title": "Meeting 11: Project Work Day",
-            "date": "Tuesday, December 1 2026",
-            "location": "During Lunch in Room 1325",
-            "content": "Learn about a KNN and implement it in our project",
-            "references": [
-                "https://docs.google.com/presentation/d/1E2TYhL0bgmUjIgEDmZKKRzU6HsG9JG85pZfqPaUmgpM/edit?usp=sharing",
-                "https://github.com/bhsmlc/bhsmlc-resources/blob/main/projects/music-recommendation-system/spotify-tracks.csv",
-                "https://github.com/bhsmlc/bhsmlc-resources/blob/main/projects/music-recommendation-system/music_rec_knn.ipynb"
             ]
         }
     ]
